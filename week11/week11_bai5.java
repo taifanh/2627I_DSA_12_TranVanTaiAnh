@@ -6,42 +6,41 @@ import java.util.*;
 import java.util.concurrent.*;
 import java.util.regex.*;
 
-class Result {
-
-    /*
-     * Complete the 'missingNumbers' function below.
-     *
-     * The function is expected to return an INTEGER_ARRAY.
-     * The function accepts following parameters:
-     *  1. INTEGER_ARRAY arr
-     *  2. INTEGER_ARRAY brr
-     */
-
-    public static List<Integer> missingNumbers(List<Integer> arr, List<Integer> brr) {
-        int minVal = Collections.min(brr);
-        int[] freq = new int[101];
-
-        for (int num : brr) {
-            freq[num - minVal]++;
-        }
-
-        for (int num : arr) {
-            freq[num - minVal]--;
-        }
-
-        List<Integer> missing = new ArrayList<>();
-        for (int i = 0; i < freq.length; i++) {
-            if (freq[i] > 0) {
-                missing.add(minVal + i);
-            }
-        }
-
-        return missing;
-    }
-
-}
-
 public class week11_bai5 {
+    public static class Result {
+
+        /*
+         * Complete the 'missingNumbers' function below.
+         *
+         * The function is expected to return an INTEGER_ARRAY.
+         * The function accepts following parameters:
+         *  1. INTEGER_ARRAY arr
+         *  2. INTEGER_ARRAY brr
+         */
+
+        public static List<Integer> missingNumbers(List<Integer> arr, List<Integer> brr) {
+            int minVal = Collections.min(brr);
+            int[] freq = new int[101];
+
+            for (int num : brr) {
+                freq[num - minVal]++;
+            }
+
+            for (int num : arr) {
+                freq[num - minVal]--;
+            }
+
+            List<Integer> missing = new ArrayList<>();
+            for (int i = 0; i < freq.length; i++) {
+                if (freq[i] > 0) {
+                    missing.add(minVal + i);
+                }
+            }
+
+            return missing;
+        }
+
+    }
     public static void main(String[] args) throws IOException {
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(System.in));
         BufferedWriter bufferedWriter = new BufferedWriter(new FileWriter(System.getenv("OUTPUT_PATH")));
