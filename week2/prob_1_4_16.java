@@ -1,3 +1,5 @@
+package week2;
+
 import java.util.Arrays;
 
 public class prob_1_4_16 {

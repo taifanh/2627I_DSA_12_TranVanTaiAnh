@@ -1,3 +1,5 @@
+package week12;
+
 // Dijkstra's Algorithm in Java
 
 import java.util.ArrayList;

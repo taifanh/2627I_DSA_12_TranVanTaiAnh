@@ -1,3 +1,5 @@
+package week10;
+
 import java.util.Scanner;
 
 public class w10_tailop_25021642 {

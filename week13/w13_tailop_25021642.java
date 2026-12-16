@@ -1,18 +1,20 @@
+package week13;
+
 import java.io.*;
 import java.util.*;
 import java.text.*;
 import java.math.*;
 import java.util.regex.*;
 
-class Cell {
-    public int r, c;
-    public Cell(int i, int j) {
-        r = i;
-        c = j;
-    }
-}
-
 public class w13_tailop_25021642 {
+
+    static class Cell {
+        public int r, c;
+        public Cell(int i, int j) {
+            r = i;
+            c = j;
+        }
+    }
 
     static int[][] grid;
     static boolean[][] visited;

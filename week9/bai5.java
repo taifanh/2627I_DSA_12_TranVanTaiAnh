@@ -1,3 +1,5 @@
+package week9;
+
 import java.util.*;
 
 public class bai5 {
